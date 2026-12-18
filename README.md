@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/piyanat012/wabpentest-final-project"><img width="100%" src="./art/capstone.svg" alt="jonatsoku3 · Full-stack developer | Wabpentest · Final-year team project with Python, FastAPI and Ollama"></a>
+  <a href="https://github.com/piyanat012/wabpentest-final-project"><img width="100%" src="./art/capstone.svg?v=cinema1" alt="jonatsoku3 · Full-stack developer | Wabpentest · Final-year team project with Python, FastAPI and Ollama"></a>
 </p>
 
 <p align="center">
