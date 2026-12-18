@@ -45,3 +45,13 @@ I build web apps for Thai-speaking users. I’m especially interested in what ha
 - **JONAT Super Clean** ตรวจรายชื่อโปรแกรมรีโมตบน Windows และอ่านรายงานก่อนเลือกเปลี่ยนการตั้งค่า
 
 </details>
+
+---
+
+### External project · โครงการอ้างอิง
+
+[**Wabpentest**](https://github.com/piyanat012/wabpentest-final-project) &nbsp; · &nbsp; [@piyanat012](https://github.com/piyanat012) &nbsp; · &nbsp; Python / FastAPI / Ollama
+
+An undergraduate project that explains web security findings in plain language using a local language model. It redacts sensitive details before generating explanations.
+
+โครงงานจบที่ใช้โมเดลภาษาในเครื่องช่วยอธิบายผลตรวจความปลอดภัยเว็บ โดยปกปิดข้อมูลอ่อนไหวก่อนส่งให้โมเดล
