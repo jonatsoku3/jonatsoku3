@@ -20,6 +20,13 @@
   <a href="https://github.com/jonatsoku3/JONAT-Super-Clean"><img width="49%" src="./art/clean.svg" alt="JONAT Super Clean — Windows remote access inventory with PowerShell"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/piyanat012/wabpentest-final-project"><img width="100%" src="./art/wabpentest.svg" alt="Wabpentest — Final-year team project using Python, FastAPI and Ollama to explain web security findings"></a>
+</p>
+<p align="center">
+  <strong>Wabpentest</strong> · My final-year project with <a href="https://github.com/piyanat012">@piyanat012</a> · <a href="https://github.com/piyanat012/wabpentest-final-project">Team repository ↗</a>
+</p>
+
 I build web apps for Thai-speaking users. I’m especially interested in what happens when a stream drops, a host leaves a room or two customers want the same appointment.
 
 <details>
@@ -31,6 +38,7 @@ I build web apps for Thai-speaking users. I’m especially interested in what ha
 - **Scheduling** · [Six booking tests](https://github.com/jonatsoku3/ChaiLai-Booking-System/blob/main/booking.test.mjs) cover availability, cancellations and deposits.
 - **Android** · [JobNextU’s SQLite helper](https://github.com/jonatsoku3/JobNextU/blob/main/app/src/main/java/com/example/jobnextu/database/DBHelper.java) connects students, job listings and application decisions on one device.
 - **Windows** · [JONAT’s controls](https://github.com/jonatsoku3/JONAT-Super-Clean#what-each-control-changes) separate inventory reports from actions that can disable remote access.
+- **Web security** · For [Wabpentest](https://github.com/piyanat012/wabpentest-final-project), our team built a tool that masks sensitive details before a local language model explains the findings in plain language.
 
 </details>
 
@@ -43,15 +51,6 @@ I build web apps for Thai-speaking users. I’m especially interested in what ha
 - **ChaiLai** เลือกช่างตามเวลาว่างและคำนวณเงินมัดจำ มีตัวอย่างโค้ดและชุดทดสอบที่รันได้โดยไม่ต้องเชื่อมต่อข้อมูลลูกค้า
 - **JobNextU** ลงประกาศ สมัครงาน และติดตามผลผ่านบัญชีทดลองสองบัญชีในเครื่อง Android เดียวกัน
 - **JONAT Super Clean** ตรวจรายชื่อโปรแกรมรีโมตบน Windows และอ่านรายงานก่อนเลือกเปลี่ยนการตั้งค่า
+- **Wabpentest** โครงงานจบที่ผมทำร่วมกับ [@piyanat012](https://github.com/piyanat012) ทีมของเราพัฒนาเครื่องมือที่ปกปิดข้อมูลอ่อนไหวก่อนให้โมเดล AI บนเครื่องอธิบายผลตรวจความปลอดภัยเว็บด้วยภาษาที่เข้าใจง่าย
 
 </details>
-
----
-
-### External project · โครงการอ้างอิง
-
-[**Wabpentest**](https://github.com/piyanat012/wabpentest-final-project) &nbsp; · &nbsp; [@piyanat012](https://github.com/piyanat012) &nbsp; · &nbsp; Python / FastAPI / Ollama
-
-An undergraduate project that explains web security findings in plain language using a local language model. It redacts sensitive details before generating explanations.
-
-โครงงานจบที่ใช้โมเดลภาษาในเครื่องช่วยอธิบายผลตรวจความปลอดภัยเว็บ โดยปกปิดข้อมูลอ่อนไหวก่อนส่งให้โมเดล
