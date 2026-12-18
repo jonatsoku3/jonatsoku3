@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jonatsoku3/jonatsoku3/blob/main/CINEMA.md"><img width="224" src="./art/cinema.svg" alt="Cinematic Mode"></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/jonatsoku3/JOJODEV_TV"><img width="49%" src="./art/city-tv.svg" alt="JOJO DEV TV — Live channel guide with Next.js, TypeScript and HLS"></a>
   <a href="https://github.com/jonatsoku3/AI-Quality-Inspection"><img width="49%" src="./art/city-vision.svg" alt="AI Quality Inspection — Visual inspection prototype with Laravel, FastAPI and Python"></a>
 </p>
