@@ -2,6 +2,8 @@
   <a href="https://github.com/piyanat012/wabpentest-final-project"><img width="100%" src="./art/capstone.svg?v=shift1" alt="jonatsoku3 · Full-stack developer | Wabpentest · Final-year team project with Python, FastAPI and Ollama"></a>
 </p>
 
+https://github.com/user-attachments/assets/3e24f01d-a37a-42a4-8af1-835a0391c7e5
+
 <p align="center">
   <a href="https://github.com/jonatsoku3/JOJODEV_TV"><img width="49%" src="./art/city-tv.svg" alt="JOJO DEV TV — Live channel guide with Next.js, TypeScript and HLS"></a>
   <a href="https://github.com/jonatsoku3/AI-Quality-Inspection"><img width="49%" src="./art/city-vision.svg" alt="AI Quality Inspection — Visual inspection prototype with Laravel, FastAPI and Python"></a>
