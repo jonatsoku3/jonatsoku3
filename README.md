@@ -2,11 +2,7 @@
   <a href="https://github.com/piyanat012/wabpentest-final-project"><img width="100%" src="./art/capstone.svg" alt="jonatsoku3 · Full-stack developer | Wabpentest · Final-year team project with Python, FastAPI and Ollama"></a>
 </p>
 
-**[Wabpentest](https://github.com/piyanat012/wabpentest-final-project)** is my final-year project with [@piyanat012](https://github.com/piyanat012). We built a tool that explains web security findings in plain language. It masks sensitive details first and runs the AI model locally by default.
-
 ## Selected projects
-
-I build web apps for Thai-speaking users. Two projects you can try here are [JOJO DEV TV](https://jojo-dev-tv.vercel.app/browse) for browsing live channels and [ChaiLai](https://v0-six-puce.vercel.app) for finding an available nail technician.
 
 <p align="center">
   <a href="https://github.com/jonatsoku3/JOJODEV_TV"><img width="49%" src="./art/city-tv.svg" alt="JOJO DEV TV — Live channel guide with Next.js, TypeScript and HLS"></a>
