@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 86">
+ <defs><linearGradient id="beam"><stop stop-color="#50fff1"/><stop offset="1" stop-color="#bb94ff"/></linearGradient></defs>
+ <rect x="2" y="2" width="516" height="82" rx="41" fill="#0a1126" stroke="url(#beam)" stroke-width="3"/>
+ <circle cx="46" cy="43" r="28" fill="#56faef"/>
+ <path d="M39 29L60 43L39 57Z" fill="#080e20"/>
+ <text x="95" y="53" font-family="Arial,sans-serif" font-weight="700" font-size="30" letter-spacing="1" fill="#f4f6ff">Cinematic Mode</text>
+ <path d="M364 36v14m10-20v26m10-38v50m10-35v20m10-26v32m10-24v16" stroke="url(#beam)" stroke-width="5" stroke-linecap="round"/>
+ <path d="M448 57l28-28m-24 0h24v24" stroke="#bea3ff" stroke-width="5" fill="none"/>
+</svg>
