@@ -1,0 +1,19 @@
+<svg width="1056" height="218" viewBox="0 0 1056 218" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="jonatsoku3 · Full-stack developer">
+<defs>
+<linearGradient id="bg" x2="1" y2=".32"><stop stop-color="#0c182a"/><stop offset="1" stop-color="#103447"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#81c2d7" opacity=".25"/></pattern>
+</defs>
+<rect width="1056" height="218" rx="18" fill="url(#bg)"/>
+<rect x="544" width="494" height="218" fill="url(#grid)"/>
+<g font-family="Verdana,Arial,sans-serif">
+<text x="48" y="96" font-size="55" font-weight="700" fill="#f8fafc">jonatsoku3</text>
+<text x="51" y="150" font-size="23" font-weight="bold" letter-spacing="3" fill="#71ecda">FULL-STACK DEVELOPER</text>
+</g>
+<g stroke-linecap="round" stroke-width="4" fill="none">
+<path stroke="#74e9db" d="M570 112H652Q673 112 688 91L708 63Q722 44 746 44H962"/>
+<path stroke="#84acfc" d="M630 174H730Q752 174 766 153L826 65Q840 44 861 44H898"/>
+<path stroke="#ffc783" d="M754 110H840Q862 110 876 131L891 153Q905 174 927 174H996"/>
+</g>
+<g stroke="#0c2334" stroke-width="5"><g fill="#74e9db"><circle cx="602" cy="112" r="10"/><circle cx="747" cy="44" r="10"/><circle cx="962" cy="44" r="10"/></g>
+<g fill="#84acfc"><circle cx="682" cy="174" r="10"/><circle cx="860" cy="44" r="10"/></g>
+<g fill="#ffc783"><circle cx="796" cy="110" r="11"/><circle cx="957" cy="174" r="10"/></g></g></svg>
