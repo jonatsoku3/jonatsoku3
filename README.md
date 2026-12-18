@@ -14,3 +14,20 @@
   <a href="https://github.com/jonatsoku3/JobNextU"><img width="49%" src="./art/city-jobs.svg" alt="JobNextU — Android job board with Java and SQLite"></a>
   <a href="https://github.com/jonatsoku3/JONAT-Super-Clean"><img width="49%" src="./art/city-clean.svg" alt="JONAT Super Clean — Windows remote access inventory with PowerShell"></a>
 </p>
+<!-- extended -->
+<p align="center">
+  <a href="https://github.com/jonatsoku3/Chujai-Bar-POS"><img width="49%" src="./art/city-pos.svg" alt="Chujai Bar POS — Manage stock and sales · GitHub"></a>
+  <a href="https://github.com/jonatsoku3/AI-Reels-Factory"><img width="49%" src="./art/city-reel.svg" alt="AI Reels Factory — Create short videos in Thai · GitHub"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/jonatsoku3/Taro-Live-Queue"><img width="49%" src="./art/city-taro.svg" alt="Taro Live Queue — Show live queues in OBS · GitHub"></a>
+  <a href="https://jonatsoku3.github.io/#project-track"><img width="49%" src="./art/city-track.svg" alt="AGRI-TRACK — Track provincial reports · Portfolio summary, private source"></a>
+</p>
+<p align="center">
+  <a href="https://jonatsoku3.github.io/#project-form"><img width="49%" src="./art/city-form.svg" alt="Formlock — Fill and print scanned forms · Portfolio summary, private source"></a>
+  <a href="https://jonatsoku3.github.io/#project-farm"><img width="49%" src="./art/city-farm.svg" alt="Agri Phitsanulok — Review crop and flood data · Portfolio summary, private source"></a>
+</p>
+<p align="center">
+  <a href="https://jonatsoku3.github.io/#project-pcap"><img width="49%" src="./art/city-pcap.svg" alt="CyberSentinel — Review offline network traffic · Portfolio summary, private source"></a>
+  <a href="https://jonatsoku3.github.io/"><img width="49%" src="./art/city-portfolio.svg" alt="Open the full bilingual portfolio"></a>
+</p>
